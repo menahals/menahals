@@ -1,71 +1,51 @@
 # Hi, I'm Menahal 👾
 
-I’m a cybersecurity student with hands-on experience in digital forensics, network traffic analysis, and system-level fundamentals, focusing on defensive security, SOC analysis and incident investigation.
+Cybersecurity Engineering student at Abu Dhabi University with
+hands-on experience in network security, digital forensics,
+incident investigation and applied AI in cybersecurity.
 
-🎯 Seeking **internship opportunities** to apply and grow my skills in real-world environments.
+Currently seeking **Summer 2027 cybersecurity internship opportunities**.
 
----
+[Portfolio](https://menahal.me) ·
+[LinkedIn](https://www.linkedin.com/in/msc-menahal/) ·
+[Email](mailto:menahals01@gmail.com)
 
-## 🚀 Current Focus
-- 🛡️ **SOC Analysis & Threat Response** 
-- 🔍 **Digital Forensics & Incident Investigation** 
-- 🌐 **Network Traffic & Threat Intelligence Analysis** 
+## Areas of Interest
 
----
+- Security Engineering & Applied AI
+- SOC Operations & Threat Detection
+- Digital Forensics & Incident Investigation
+- Network Security & Infrastructure Defense
 
-## 💻 Projects
+## Featured Projects
 
-<details>
-<summary>🕵️ Digital Forensics Investigation</summary>
+- **CyberCare** — An intelligent personal cybersecurity assistant
+  integrating machine learning and contextual analysis for phishing
+  and social engineering detection. (Ongoing Capstone Project)
 
-- Reconstructed a 4-day data leakage timeline across PC, USB, and CD-R evidence  
-- Recovered deleted files, emails, and cloud artifacts despite anti-forensics attempts  
-- Correlated registry, browser, and system artifacts to establish user activity  
+- **Network Incident Analysis and Forensics** — Network traffic
+  analysis, SIEM-based log correlation, incident reconstruction
+  and MITRE ATT&CK mapping.
 
-</details>
+- **Firewall, Web Filtering and Secure Email** — Linux firewall
+  configuration, proxy-based web filtering and certificate-based
+  email security.
 
-<details>
-<summary>🌐 Network Traffic Analysis</summary>
+- **Digital Forensics Investigation** — Evidence acquisition,
+  artifact recovery and incident timeline reconstruction.
 
-- Analyzed DHCP and SMTP traffic using Wireshark  
-- Identified abnormal patterns and potential indicators of compromise  
-- Documented findings and suggested mitigation approaches  
+## Technical Skills
 
-</details>
+**Languages:** Python, Java, C/C++, SQL, Bash, JavaScript
 
-<details>
-<summary>🤖 Arduino Sumo Robot Car</summary>
+**Security Tools:** Wireshark, Nmap, Splunk, Autopsy, FTK Imager, MobSF, Keycloak, OpenSSL, iptables, Squid
 
-🔗 [GitHub Repo](https://github.com/menahals/ArduinoSumoRobotCar)  
+**Technologies:** Linux, Docker, FastAPI, REST APIs, OAuth 2.0, JWT, Machine Learning, Git/GitHub
 
-- Built and programmed an Arduino-based robot with motor control  
-- Achieved 3rd place in competition  
-- Applied embedded systems and real-time control fundamentals  
+## Certifications
 
-</details>
-
-<details>
-<summary>⛓️ Deadlock Simulator</summary>
-
-🔗 [GitHub Repo](https://github.com/menahals/DeadlockSimulator)  
-
-- JavaFX desktop app for visualizing Operating System deadlock scenarios  
-- Implements Wait-Die prevention, priority allocation, and RAG simulation
-- Built with Java, Maven, and OOP design
-
-</details>
-
----
-
-## 🏅 Certifications 
-- Cisco: Introduction to Cybersecurity
-- Cisco: Networking Basics
-- Cisco: Endpoint Security
-- IBM: AI Fundamentals
-- 🏆 Dean’s Honour Roll 
-
----
-
-## 📫 Contact Me
-- LinkedIn: [https://www.linkedin.com/in/msc-menahal/](https://www.linkedin.com/in/msc-menahal/)  
-- Email: menahals01@gmail.com  
+- [Cisco Junior Cybersecurity Analyst Career Path](https://www.credly.com/badges/08d26e89-3695-418a-b243-ac1ef9ea7848)
+- [Cisco Introduction to Cybersecurity](https://www.credly.com/badges/1354d456-e2d5-488f-b06e-f0191154f5e9)
+- [Cisco Networking Basics](https://www.credly.com/badges/bd2bb0e3-49cf-4a70-889f-6613bd113e56/public_url)
+- [Cisco Endpoint Security](https://www.credly.com/badges/f3831eb9-0968-43aa-9fb6-ce2f09145108/public_url)
+- [IBM AI Fundamentals](https://www.credly.com/badges/e9005e70-094b-4ecb-9bc6-8c0be777a497/public_url)
