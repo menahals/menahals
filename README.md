@@ -23,16 +23,17 @@ Currently seeking **Summer 2027 cybersecurity internship opportunities**.
   integrating machine learning and contextual analysis for phishing
   and social engineering detection. (Ongoing Capstone Project)
 
-- **Network Incident Analysis and Forensics** — Network traffic
-  analysis, SIEM-based log correlation, incident reconstruction
-  and MITRE ATT&CK mapping.
+- **[Network Incident Analysis and Forensics](https://github.com/menahals/network_incident_investigation)** — Network traffic analysis, SIEM-based log correlation, incident reconstruction and MITRE ATT&CK mapping.
 
-- **Firewall, Web Filtering and Secure Email** — Linux firewall
-  configuration, proxy-based web filtering and certificate-based
-  email security.
+- **[Firewall, Web Filtering and Secure Email](https://github.com/menahals/linux_firewall_web_security)** — Linux firewall configuration, proxy-based web filtering and certificate-based email security.
 
-- **Digital Forensics Investigation** — Evidence acquisition,
-  artifact recovery and incident timeline reconstruction.
+- **[Digital Forensics Investigation](https://github.com/menahals/digital-forensics-investigation)** — Evidence analysis, artifact recovery and incident timeline reconstruction.
+
+- **[Identity and Access Management](https://github.com/menahals/identity-access-management)** — Linux access controls, Keycloak authentication, OAuth 2.0, JWT analysis and identity federation.
+
+- **[Android Application Security Assessment](https://github.com/menahals/android-application-security-assessment)** — Static security analysis, vulnerability assessment, risk prioritization and remediation using MobSF.
+
+- **[Symmetric Block Cipher Design](https://github.com/menahals/symmetric-block-cipher)** — Symmetric cipher implementation, key expansion, CBC encryption and cryptographic testing.
 
 ## Technical Skills
 
